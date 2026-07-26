@@ -1,0 +1,27 @@
+{
+  "name": "merge-xcel-ai",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Excel 智能合并工具 - 面向广告优化师的 Excel 文件智能合并工具",
+  "author": "添碗",
+  "license": "CC-BY-NC-4.0",
+  "homepage": "https://添碗.github.io/MergeXcelAI",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "deploy": "npm run build && npx gh-pages -d dist"
+  },
+  "dependencies": {
+    "vue": "^3.4.0",
+    "pinia": "^2.1.0",
+    "element-plus": "^2.8.0",
+    "xlsx": "^0.18.5",
+    "@element-plus/icons-vue": "^2.3.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.0",
+    "vite": "^5.4.0"
+  }
+}
