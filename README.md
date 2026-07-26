@@ -1,5 +1,7 @@
 # Excel 智能合并工具
 
+在线dome:https://qbbhgn.github.io/MergeXcelAI/
+
 > 面向广告优化师的 Excel 文件智能合并工具 — 支持 AI 智能生成合并规则，也支持手动灵活配置。
 
 ## 操作Excel，例如：
